@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ORAKTION | أوراكشن — إعلانات وحكايات ووثائقيات بالذكاء الاصطناعي</title>
-<meta name="description" content="أوراكشن استوديو إبداعي يصنع إعلانات سينمائية وحكايات متحركة وأفلامًا وثائقية بالذكاء الاصطناعي، ويدير الحسابات بالكامل لعملاء من كل مكان.">
+<title>ORAKTION | أوراكشن — إعلانات وتريلرات كتب وحكايات بالذكاء الاصطناعي</title>
+<meta name="description" content="أوراكشن استوديو إبداعي يصنع تريلرات سينمائية للكتب والروايات، وكتبًا صوتية بأداء تمثيلي، وإعلانات وحكايات متحركة بالذكاء الاصطناعي، لدور النشر والكتّاب والعلامات في كل مكان.">
 <meta property="og:title" content="ORAKTION | أوراكشن">
 <meta property="og:description" content="إعلانات وحكايات ووثائقيات ومحتوى بالذكاء الاصطناعي من أفكار غير مألوفة.">
 <meta property="og:image" content="https://salman-creative-work.github.io/assets/oraktion-official-logo.jpg">
@@ -125,11 +125,11 @@ form.brief select,form.brief textarea{width:100%;min-height:48px;padding:10px 12
 form.brief textarea{min-height:110px;resize:vertical}
 footer{border-top:1px solid var(--line);padding:30px 0 40px;color:#8f84a0;font-size:13px}
 footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.sectors{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sectors{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .sector{display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:12px;background:var(--panel);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
 .sector:hover{border-color:#65d9ee88;transform:translateY(-2px)}
 .sector .ico{font-size:28px}.sector h3{font-size:18px}.sector p{margin:0;color:var(--muted);font-size:14px;flex:1}.sector .go{color:var(--cyan);font-size:14px;margin-top:6px}
-@media(max-width:1000px){.sectors{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1200px){.sectors{grid-template-columns:repeat(3,1fr)}}@media(max-width:1000px){.sectors{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.sectors{grid-template-columns:1fr}}
 /* featured */
 .featw{display:grid;grid-template-columns:.8fr 1.2fr;gap:0;border:1px solid #ffffff2a;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#1a1230,#0f0c1c);margin-bottom:30px;box-shadow:0 24px 70px #0007}
@@ -183,7 +183,7 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
 /* modal */
 .modal{position:fixed;inset:0;z-index:60;background:#000c;display:none;align-items:center;justify-content:center;padding:20px}
 .modal.open{display:flex}
-.modal video{max-height:86vh;max-width:min(520px,100%);border-radius:12px;background:#000}
+.modal video{max-height:86vh;max-width:min(960px,100%);border-radius:12px;background:#000}
 .modal .x{position:absolute;top:16px;inset-inline-end:16px;width:46px;height:46px;border-radius:50%;border:1px solid #ffffff40;background:#0008;color:#fff;font-size:20px;cursor:pointer}
 .mbar{display:none}
 .hint{display:none}
@@ -210,6 +210,51 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
  .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px}
  .mbar .w{padding:0 16px;border:1px solid #2fbf71;color:#5fe39a}.mbar .c{background:linear-gradient(135deg,#7e41b4,#2a8f8c);color:#fff}
 }
+
+/* books & publishers */
+#books{background:radial-gradient(1200px 500px at 85% 0%,#7e41b41f,transparent 60%),radial-gradient(900px 420px at 0% 100%,#2a8f8c1a,transparent 60%)}
+.bk-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;margin-bottom:38px}
+.bk-intro h2{font-size:clamp(32px,4vw,52px);font-weight:800}
+.bk-intro h2 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bk-intro .lead{font-size:17.5px;color:#d7cce6;margin:18px 0 24px}
+.bk-who{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.bk-who span{font-size:13.5px;padding:7px 14px;border-radius:30px;border:1px solid #65d9ee55;color:#cfeff6;background:#65d9ee0d}
+.bk-shelf{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.bk-shelf .work .cap small{color:var(--pink)}
+.bk-why{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:44px}
+.bk-why article{padding:20px;border-radius:12px;background:#ffffff07;border:1px solid var(--line)}
+.bk-why b{display:block;font-size:26px;margin-bottom:8px}
+.bk-why h3{font-size:16.5px;margin-bottom:6px}.bk-why p{margin:0;font-size:14px;color:var(--muted)}
+.bk-svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bk-svc .pk .ask{color:var(--muted);font-size:13px;margin:0 0 14px}
+.bk-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bk-cards article{padding:24px;border-radius:12px;border:1px solid var(--line);background:var(--panel)}
+.bk-cards h3{font-size:18px;margin-bottom:8px}.bk-cards p{margin:0;color:var(--muted);font-size:14.5px}
+.bk-cards .ico{font-size:26px;margin-bottom:10px;display:block}
+.bk-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:40px;padding:26px 28px;border-radius:16px;border:1px solid #65d9ee66;background:linear-gradient(135deg,#1a1230,#0f0c1c)}
+.bk-cta h3{font-size:22px;margin-bottom:6px}.bk-cta p{margin:0;color:var(--muted)}
+@media(max-width:1000px){.bk-intro{grid-template-columns:1fr}.bk-why{grid-template-columns:repeat(2,1fr)}.bk-svc,.bk-cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.bk-why,.bk-cards{grid-template-columns:1fr}.bk-svc{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding:4px 20px 10px;scrollbar-width:none}.bk-svc::-webkit-scrollbar{display:none}.bk-svc>*{flex:0 0 84%;scroll-snap-align:start}.bk-cta .btn{flex:1 1 100%}}
+
+.bk-partner{margin-top:48px;padding:30px;border-radius:18px;border:1px solid #65d9ee55;background:linear-gradient(160deg,#1c1333,#0e0b1a 70%)}
+.bk-partner .head{margin-bottom:22px}
+.bk-perks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 26px}
+.bk-perks div{padding:14px 16px;border-radius:12px;background:#ffffff08;border:1px solid var(--line);font-size:14px;color:#ddd0ea}
+.bk-perks b{display:block;color:#fff;font-size:15px;margin-bottom:2px}
+.bk-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pk .val{margin:-6px 0 14px;font-size:13px;color:#ffb8ef}
+.bk-terms{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.bk-terms span{font-size:13.5px;padding:8px 14px;border-radius:30px;border:1px dashed #ed72d880;background:#ed72d810;color:#f3e6fb}
+@media(max-width:1000px){.bk-perks{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.bk-partner{padding:20px 16px}.bk-perks{grid-template-columns:1fr}.bk-plans{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-16px;padding:4px 16px 10px;scrollbar-width:none}.bk-plans::-webkit-scrollbar{display:none}.bk-plans>*{flex:0 0 86%;scroll-snap-align:start}}
+
+.locke{grid-template-columns:.8fr 1.2fr;margin-bottom:44px;border-color:#efcf9466;background:radial-gradient(700px 380px at 90% 10%,#efcf941a,transparent 60%),linear-gradient(135deg,#0b1024,#080b16)}
+.locke .badge{background:linear-gradient(110deg,#efcf94,#fff5e3 50%,#7af4ff);color:#080b16}
+.locke h3 em{font-style:normal;color:#efcf94}
+.locke .pts span{border-color:#efcf9440}
+.locke .why{border-color:#efcf94}
+.locke .cred{font-size:13px;color:#a99bb8;margin:0 0 18px}
+@media(max-width:860px){.locke{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -219,9 +264,10 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
   <button class="menu" type="button" aria-expanded="false" data-label-ar="القائمة" data-label-en="Menu">☰</button>
   <nav class="nav">
    <a href="#work" data-ar="أعمالنا" data-en="Our work">أعمالنا</a>
+   <a href="#books" class="hl" data-ar="للكتّاب ودور النشر" data-en="Authors &amp; publishers">للكتّاب ودور النشر</a>
    <a href="#voices" data-ar="الأصوات" data-en="Voices">الأصوات</a>
    <a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
-   <a href="#packages" class="hl" data-ar="دعنا نصنع محتواك" data-en="Let us create your content">دعنا نصنع محتواك</a>
+   <a href="#packages" data-ar="دعنا نصنع محتواك" data-en="Let us create your content">دعنا نصنع محتواك</a>
    <a href="#sectors" data-ar="حلول حسب القطاع" data-en="By sector">حلول حسب القطاع</a>
    <a href="#vision" data-ar="رؤيتنا" data-en="Our vision">رؤيتنا</a>
    <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
@@ -239,16 +285,19 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
   <div class="cta">
    <a class="btn primary" href="#packages" data-ar="دعنا نصنع محتواك ✦" data-en="Let us create your content ✦">دعنا نصنع محتواك ✦</a>
    <a class="btn" href="#work" data-ar="شاهد أعمالنا" data-en="See our work">شاهد أعمالنا</a>
+   <a class="btn" href="#books" data-ar="📚 لدور النشر والكتّاب" data-en="📚 For publishers &amp; authors">📚 لدور النشر والكتّاب</a>
   </div>
   <div class="proof">
    <span data-ar="&lt;b&gt;10 آلاف&lt;/b&gt; مشاهدة لإعلان GAMESTORE في أول 5 أيام" data-en="&lt;b&gt;10K&lt;/b&gt; views for the GAMESTORE ad in its first 5 days"><b>10 آلاف</b> مشاهدة لإعلان GAMESTORE في أول 5 أيام</span>
+   <span data-ar="&lt;b&gt;لدور النشر:&lt;/b&gt; تريلرات وكتب صوتية لإصداراتكم" data-en="&lt;b&gt;For publishers:&lt;/b&gt; trailers &amp; audiobooks for your titles"><a href="#books" style="text-decoration:none"><b>لدور النشر:</b> تريلرات وكتب صوتية لإصداراتكم</a></span>
+   <span data-ar="&lt;b&gt;في الصدارة:&lt;/b&gt; أغنية «ضحكتي تخفي دهائي» من عالم «أكاذيب لوك لامورا»" data-en="&lt;b&gt;Featured:&lt;/b&gt; the song “My Smile Hides My Cunning” from The Lies of Locke Lamora"><b>في الصدارة:</b> أغنية «ضحكتي تخفي دهائي» من عالم «أكاذيب لوك لامورا»</span>
    <span data-ar="&lt;b&gt;جديد:&lt;/b&gt; «سالي» بوجوه وأصوات حقيقية" data-en="&lt;b&gt;New:&lt;/b&gt; Sally, with real faces and voices"><b>جديد:</b> «سالي» بوجوه وأصوات حقيقية</span>
    <span data-ar="إعلانات · حكايات · وثائقيات · إدارة حسابات · أصوات" data-en="Ads · Stories · Documentaries · Account management · Voices">إعلانات · حكايات · وثائقيات · إدارة حسابات · أصوات</span>
   </div>
  </div>
- <button class="poster" type="button" data-ig="DfvErITtCep" aria-label="Sally">
-  <span class="pic" style="--s:1"><img src="assets/sally.avif" alt="سالي — ORAKTION" width="480" height="600" fetchpriority="high"></span>
-  <span class="play" data-ar="▶ جديد: شاهد تريلر «سالي»" data-en="▶ New: watch the Sally trailer">▶ جديد: شاهد تريلر «سالي»</span>
+ <button class="poster" type="button" data-video="assets/locke-song.mp4" aria-label="ضحكتي تخفي دهائي">
+  <span class="pic" style="--s:1"><img src="assets/locke.webp" alt="ضحكتي تخفي دهائي — أكاذيب لوك لامورا — ORAKTION" width="800" height="1000" fetchpriority="high"></span>
+  <span class="play" data-ar="▶ استمع إلى «ضحكتي تخفي دهائي»" data-en="▶ Play “My Smile Hides My Cunning”">▶ استمع إلى «ضحكتي تخفي دهائي»</span>
  </button>
 </section>
 
@@ -273,6 +322,63 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
   <button type="button" aria-pressed="false" data-f="trailer" data-ar="تريلرات" data-en="Trailers">تريلرات</button>
  </div>
  <div class="works" id="works"></div>
+</div></section>
+
+<section class="block" id="books"><div class="shell">
+ <article class="featw locke" id="locke">
+  <button class="fpic" type="button" data-video="assets/locke-song.mp4" aria-label="ضحكتي تخفي دهائي"><img src="assets/locke.webp" alt="أكاذيب لوك لامورا — ORAKTION" width="800" height="1000" loading="lazy"><span class="play" data-ar="▶ استمع إلى الأغنية" data-en="▶ Play the song">▶ استمع إلى الأغنية</span></button>
+  <div class="ftx">
+   <span class="badge" data-ar="في الصدارة · أغنية من عالم رواية" data-en="FEATURED · A SONG FROM A NOVEL'S WORLD">في الصدارة · أغنية من عالم رواية</span>
+   <h3 data-ar="«ضحكتي تخفي دهائي» — &lt;em&gt;لا تثق بكل ضحكة.&lt;/em&gt;" data-en="“My Smile Hides My Cunning” — &lt;em&gt;never trust every smile.&lt;/em&gt;">«ضحكتي تخفي دهائي» — <em>لا تثق بكل ضحكة.</em></h3>
+   <p data-ar="أغنية كُتبت من قلب رواية «أكاذيب لوك لامورا» لسكوت لينش، على لسان الطفل لوك وهو يخدع مدينة كامور بابتسامته. كلماتها من أحداث الرواية، وكليبها من مشاهد عالمها: الأبراج الزجاجية المتوهجة، وتلّ الظلال، وصانع اللصوص. وهي أول ما يخرج من مشروعنا لتحويل الرواية إلى حلقات سينمائية عربية." data-en="A song written from the heart of Scott Lynch's The Lies of Locke Lamora, in the voice of young Locke as he fools the city of Camorr with a smile. Its lyrics come from the novel's events and its video from the novel's world: the glowing glass towers, Shades' Hill and the Thiefmaker. It is the first release from our project turning the novel into Arabic cinematic episodes.">أغنية كُتبت من قلب رواية «أكاذيب لوك لامورا» لسكوت لينش، على لسان الطفل لوك وهو يخدع مدينة كامور بابتسامته. كلماتها من أحداث الرواية، وكليبها من مشاهد عالمها: الأبراج الزجاجية المتوهجة، وتلّ الظلال، وصانع اللصوص. وهي أول ما يخرج من مشروعنا لتحويل الرواية إلى حلقات سينمائية عربية.</p>
+   <div class="pts"><span data-ar="كلمات من أحداث الرواية" data-en="Lyrics from the novel's events">كلمات من أحداث الرواية</span><span data-ar="غناء بصوت بشري حقيقي" data-en="Sung by a real human voice">غناء بصوت بشري حقيقي</span><span data-ar="كليب من عالم الرواية" data-en="A video from the novel's world">كليب من عالم الرواية</span><span data-ar="الحلقات السينمائية قيد الإنتاج" data-en="Cinematic episodes in production">الحلقات السينمائية قيد الإنتاج</span></div>
+   <p class="cred" data-ar="كلمات: سينباي دونو · غناء: نور علي · إنتاج: ORAKTION AI" data-en="Lyrics: Senpai Dono · Vocals: Noor Ali · Production: ORAKTION AI">كلمات: سينباي دونو · غناء: نور علي · إنتاج: ORAKTION AI</p>
+   <p class="why" data-ar="ما يعنيه لدار النشر: أغنية تحمل اسم كتابكم تصل إلى قرّاء لم يسمعوا به بعد، وتبقى في ذاكرتهم حتى يشتروه." data-en="What it means for a publisher: a song carrying your book's name reaches readers who haven't heard of it yet, and stays with them until they buy it.">ما يعنيه لدار النشر: أغنية تحمل اسم كتابكم تصل إلى قرّاء لم يسمعوا به بعد، وتبقى في ذاكرتهم حتى يشتروه.</p>
+   <div class="cta"><button class="btn primary" type="button" data-video="assets/locke-song.mp4" data-ar="▶ استمع إلى الأغنية" data-en="▶ Play the song">▶ استمع إلى الأغنية</button><a class="btn" id="bk-wa3" target="_blank" rel="noopener" data-ar="نريد أغنية لروايتنا ↗" data-en="We want a song for our novel ↗">نريد أغنية لروايتنا ↗</a><a class="btn" href="https://www.instagram.com/reel/DgS30UuNgVr/" target="_blank" rel="noopener" data-ar="على إنستغرام ↗" data-en="On Instagram ↗">على إنستغرام ↗</a></div>
+  </div>
+ </article>
+ <div class="bk-intro">
+  <div>
+   <p class="eyebrow" data-ar="أوراكشن للكتب · لدور النشر والكتّاب" data-en="ORAKTION BOOKS · FOR PUBLISHERS &amp; AUTHORS">أوراكشن للكتب · لدور النشر والكتّاب</p>
+   <h2 data-ar="نجعل القارئ يرى الرواية &lt;em&gt;قبل أن يفتح صفحتها الأولى.&lt;/em&gt;" data-en="Readers see the novel &lt;em&gt;before they open the first page.&lt;/em&gt;">نجعل القارئ يرى الرواية <em>قبل أن يفتح صفحتها الأولى.</em></h2>
+   <p class="lead" data-ar="نقرأ الكتاب كما يقرؤه محبّوه، ثم نحوّل عالمه وشخصياته إلى تريلر سينمائي وكتاب صوتي بأداء تمثيلي وأغنية ومحتوى إطلاق كامل. كل ذلك بالذكاء الاصطناعي وبأصوات بشرية حقيقية، ووفيًّا لنص المؤلف." data-en="We read the book the way its fans do, then turn its world and characters into a cinematic trailer, a dramatized audiobook, a song and a full launch campaign. All made with AI and real human voices, and faithful to the author's text.">نقرأ الكتاب كما يقرؤه محبّوه، ثم نحوّل عالمه وشخصياته إلى تريلر سينمائي وكتاب صوتي بأداء تمثيلي وأغنية ومحتوى إطلاق كامل. كل ذلك بالذكاء الاصطناعي وبأصوات بشرية حقيقية، ووفيًّا لنص المؤلف.</p>
+   <div class="bk-who"><span data-ar="📚 دور النشر" data-en="📚 Publishing houses">📚 دور النشر</span><span data-ar="✍️ الكتّاب والروائيون" data-en="✍️ Authors &amp; novelists">✍️ الكتّاب والروائيون</span><span data-ar="🌍 دور الترجمة" data-en="🌍 Translation houses">🌍 دور الترجمة</span><span data-ar="🧒 ناشرو كتب الأطفال" data-en="🧒 Children's publishers">🧒 ناشرو كتب الأطفال</span><span data-ar="🎪 معارض الكتاب" data-en="🎪 Book fairs">🎪 معارض الكتاب</span></div>
+   <div class="cta"><a class="btn primary" id="bk-wa" target="_blank" rel="noopener" data-ar="أرسل لنا كتابكم ↗" data-en="Send us your book ↗">أرسل لنا كتابكم ↗</a><a class="btn" href="#bk-services" data-ar="ماذا نصنع لكتابكم" data-en="What we make for your book">ماذا نصنع لكتابكم</a><a class="btn" href="#bk-partner" data-ar="🤝 شراكة دائمة" data-en="🤝 Ongoing partnership">🤝 شراكة دائمة</a></div>
+  </div>
+  <div>
+   <p class="eyebrow" data-ar="عوالم أدبية صنعناها" data-en="LITERARY WORLDS WE BUILT">عوالم أدبية صنعناها</p>
+   <div class="bk-shelf" id="bk-shelf"></div>
+  </div>
+ </div>
+
+ <div class="bk-why" id="bk-why"></div>
+
+ <div class="head" id="bk-services"><div><p class="eyebrow" data-ar="خدمات الكتب" data-en="BOOK SERVICES">خدمات الكتب</p><h2 data-ar="من الغلاف إلى الشاشة." data-en="From the cover to the screen.">من الغلاف إلى الشاشة.</h2></div>
+ <p data-ar="اختاروا خدمة واحدة لإصدار جديد، أو باقة إطلاق كاملة لموسم معرض الكتاب." data-en="Pick one service for a new title, or a full launch package for book-fair season.">اختاروا خدمة واحدة لإصدار جديد، أو باقة إطلاق كاملة لموسم معرض الكتاب.</p></div>
+ <p class="hint" data-ar="اسحب لمشاهدة المزيد ←" data-en="Swipe to see more →">اسحب لمشاهدة المزيد ←</p>
+ <div class="bk-svc" id="bk-svc"></div>
+
+ <div class="bk-partner" id="bk-partner">
+  <div class="head"><div><p class="eyebrow" data-ar="شراكة دائمة · أسعار خاصة لدور النشر" data-en="ONGOING PARTNERSHIP · SPECIAL PUBLISHER RATES">شراكة دائمة · أسعار خاصة لدور النشر</p><h2 data-ar="شريك أوراكشن للنشر." data-en="ORAKTION Publishing Partner.">شريك أوراكشن للنشر.</h2></div>
+  <p data-ar="لدور النشر التي تصدر أكثر من كتاب في الموسم: باقة شهرية ثابتة بسعر أقل من سعر كل خدمة منفردة، وفريق يعرف إصداراتكم وهويتكم من أول يوم." data-en="For publishers releasing several titles a season: a fixed monthly plan priced below the per-item rates, and a team that knows your list and identity from day one.">لدور النشر التي تصدر أكثر من كتاب في الموسم: باقة شهرية ثابتة بسعر أقل من سعر كل خدمة منفردة، وفريق يعرف إصداراتكم وهويتكم من أول يوم.</p></div>
+  <div class="bk-perks" id="bk-perks"></div>
+  <p class="hint" data-ar="اسحب لمشاهدة المزيد ←" data-en="Swipe to see more →">اسحب لمشاهدة المزيد ←</p>
+  <div class="bk-plans" id="bk-plans"></div>
+  <div class="bk-terms" id="bk-terms"></div>
+  <p class="note" data-ar="تبدأ الشراكة باتفاقية مكتوبة تحدد الإصدارات ومواعيد التسليم والحقوق. الخدمات غير المستخدمة في شهر تُرحَّل إلى الشهر التالي مرة واحدة." data-en="Every partnership starts with a written agreement covering titles, delivery dates and rights. Unused services roll over to the next month once.">تبدأ الشراكة باتفاقية مكتوبة تحدد الإصدارات ومواعيد التسليم والحقوق. الخدمات غير المستخدمة في شهر تُرحَّل إلى الشهر التالي مرة واحدة.</p>
+ </div>
+
+ <h3 class="sub" data-ar="كيف نعمل مع دور النشر" data-en="How we work with publishers">كيف نعمل مع دور النشر</h3>
+ <div class="bk-cards">
+  <article><span class="ico">📖</span><h3 data-ar="نقرأ قبل أن نصنع" data-en="We read before we make">نقرأ قبل أن نصنع</h3><p data-ar="نستخرج من النص أوصاف الشخصيات والأماكن والأجواء، فيأتي العمل مطابقًا لما تخيّله القارئ والمؤلف." data-en="We draw character, place and mood descriptions from the text itself, so the result matches what readers and the author imagined.">نستخرج من النص أوصاف الشخصيات والأماكن والأجواء، فيأتي العمل مطابقًا لما تخيّله القارئ والمؤلف.</p></article>
+  <article><span class="ico">🔒</span><h3 data-ar="حقوقكم محفوظة" data-en="Your rights, protected">حقوقكم محفوظة</h3><p data-ar="نعمل فقط على إصدارات تملك الدار أو المؤلف حقوقها، ونلتزم بسرّية المخطوطات غير المنشورة، ويُسلَّم العمل باسمكم." data-en="We only work on titles the publisher or author holds the rights to, keep unpublished manuscripts confidential, and deliver the work under your name.">نعمل فقط على إصدارات تملك الدار أو المؤلف حقوقها، ونلتزم بسرّية المخطوطات غير المنشورة، ويُسلَّم العمل باسمكم.</p></article>
+  <article><span class="ico">🎬</span><h3 data-ar="لوحة قصة قبل التوليد" data-en="A storyboard first">لوحة قصة قبل التوليد</h3><p data-ar="ترون الشخصيات ولوحة القصة وتوافقون عليها قبل الإنتاج، فلا مفاجآت في النسخة النهائية." data-en="You see and approve the characters and storyboard before production, so the final cut holds no surprises.">ترون الشخصيات ولوحة القصة وتوافقون عليها قبل الإنتاج، فلا مفاجآت في النسخة النهائية.</p></article>
+ </div>
+
+ <div class="bk-cta">
+  <div><h3 data-ar="لديكم إصدار جديد أو رواية تستحق أن تُرى؟" data-en="Have a new title, or a novel that deserves to be seen?">لديكم إصدار جديد أو رواية تستحق أن تُرى؟</h3><p data-ar="أرسلوا اسم الكتاب وموعد إطلاقه، ونعود إليكم بفكرة تريلر وعرض واضح." data-en="Send us the title and its launch date, and we'll come back with a trailer concept and a clear offer.">أرسلوا اسم الكتاب وموعد إطلاقه، ونعود إليكم بفكرة تريلر وعرض واضح.</p></div>
+  <a class="btn primary" id="bk-wa2" target="_blank" rel="noopener" data-ar="ابدأ مع أوراكشن ↗" data-en="Start with ORAKTION ↗">ابدأ مع أوراكشن ↗</a>
+ </div>
 </div></section>
 
 <section class="block" id="voices"><div class="shell">
@@ -332,7 +438,7 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
 <section class="block" id="sectors"><div class="shell">
  <div class="head"><div><p class="eyebrow" data-ar="حلول حسب القطاع" data-en="SOLUTIONS BY SECTOR">حلول حسب القطاع</p><h2 data-ar="عرض مصمم لمجالك." data-en="A presentation built for your field.">عرض مصمم لمجالك.</h2></div>
  <p data-ar="اختر مجالك وشاهد ما نصنعه له: الخدمات والتصوير وأفكار المحتوى وطريقة العمل." data-en="Choose your field and see what we make for it: services, photography, content ideas and how we work.">اختر مجالك وشاهد ما نصنعه له: الخدمات والتصوير وأفكار المحتوى وطريقة العمل.</p></div>
- <div class="sectors"><a class="sector" href="decks/clinics.html"><span class="ico">🏥</span><h3 data-ar="العيادات الطبية" data-en="Medical clinics">العيادات الطبية</h3><p data-ar="محتوى يبني ثقة المراجع قبل أن يحجز، ويلتزم بضوابط الإعلان الطبي." data-en="Content that earns patient trust before booking, within medical advertising rules.">محتوى يبني ثقة المراجع قبل أن يحجز، ويلتزم بضوابط الإعلان الطبي.</p><span class="go" data-ar="شاهد العرض ←" data-en="View the presentation →">شاهد العرض ←</span></a><a class="sector" href="decks/gyms.html"><span class="ico">🏋️</span><h3 data-ar="النوادي الرياضية" data-en="Gyms &amp; fitness">النوادي الرياضية</h3><p data-ar="محتوى يخاطب من لم يشترك بعد، ويحمل طاقة المكان والمدربين." data-en="Content that speaks to people who haven’t joined yet, with the energy of your space.">محتوى يخاطب من لم يشترك بعد، ويحمل طاقة المكان والمدربين.</p><span class="go" data-ar="شاهد العرض ←" data-en="View the presentation →">شاهد العرض ←</span></a><a class="sector" href="decks/makeup.html"><span class="ico">💄</span><h3 data-ar="خبيرات المكياج" data-en="Makeup artists">خبيرات المكياج</h3><p data-ar="تحولات حقيقية بمونتاج سينمائي، وإعلانات تجعل اسمكِ علامة." data-en="Real transformations with cinematic editing, and ads that turn your name into a brand.">تحولات حقيقية بمونتاج سينمائي، وإعلانات تجعل اسمكِ علامة.</p><span class="go" data-ar="شاهد العرض ←" data-en="View the presentation →">شاهد العرض ←</span></a><a class="sector" href="decks/institutes.html"><span class="ico">🎓</span><h3 data-ar="المعاهد ومراكز التدريب" data-en="Institutes &amp; training">المعاهد ومراكز التدريب</h3><p data-ar="فيديوهات تملأ مقاعد الدورات في كل موسم تسجيل." data-en="Videos that fill your courses every enrolment season.">فيديوهات تملأ مقاعد الدورات في كل موسم تسجيل.</p><span class="go" data-ar="شاهد العرض ←" data-en="View the presentation →">شاهد العرض ←</span></a></div>
+ <div class="sectors"><a class="sector" href="#books" style="border-color:#65d9ee66"><span class="ico">📚</span><h3 data-ar="دور النشر والكتّاب" data-en="Publishers &amp; authors">دور النشر والكتّاب</h3><p data-ar="تريلرات للروايات، كتب صوتية بأداء تمثيلي، ومحتوى يبيع الإصدار قبل المعرض." data-en="Novel trailers, dramatized audiobooks and content that sells the title before the fair.">تريلرات للروايات، كتب صوتية بأداء تمثيلي، ومحتوى يبيع الإصدار قبل المعرض.</p><span class="go" data-ar="شاهد العرض ←" data-en="View the presentation →">شاهد العرض ←</span></a><a class="sector" href="decks/clinics.html"><span class="ico">🏥</span><h3 data-ar="العيادات الطبية" data-en="Medical clinics">العيادات الطبية</h3><p data-ar="محتوى يبني ثقة المراجع قبل أن يحجز، ويلتزم بضوابط الإعلان الطبي." data-en="Content that earns patient trust before booking, within medical advertising rules.">محتوى يبني ثقة المراجع قبل أن يحجز، ويلتزم بضوابط الإعلان الطبي.</p><span class="go" data-ar="شاهد العرض ←" data-en="View the presentation →">شاهد العرض ←</span></a><a class="sector" href="decks/gyms.html"><span class="ico">🏋️</span><h3 data-ar="النوادي الرياضية" data-en="Gyms &amp; fitness">النوادي الرياضية</h3><p data-ar="محتوى يخاطب من لم يشترك بعد، ويحمل طاقة المكان والمدربين." data-en="Content that speaks to people who haven’t joined yet, with the energy of your space.">محتوى يخاطب من لم يشترك بعد، ويحمل طاقة المكان والمدربين.</p><span class="go" data-ar="شاهد العرض ←" data-en="View the presentation →">شاهد العرض ←</span></a><a class="sector" href="decks/makeup.html"><span class="ico">💄</span><h3 data-ar="خبيرات المكياج" data-en="Makeup artists">خبيرات المكياج</h3><p data-ar="تحولات حقيقية بمونتاج سينمائي، وإعلانات تجعل اسمكِ علامة." data-en="Real transformations with cinematic editing, and ads that turn your name into a brand.">تحولات حقيقية بمونتاج سينمائي، وإعلانات تجعل اسمكِ علامة.</p><span class="go" data-ar="شاهد العرض ←" data-en="View the presentation →">شاهد العرض ←</span></a><a class="sector" href="decks/institutes.html"><span class="ico">🎓</span><h3 data-ar="المعاهد ومراكز التدريب" data-en="Institutes &amp; training">المعاهد ومراكز التدريب</h3><p data-ar="فيديوهات تملأ مقاعد الدورات في كل موسم تسجيل." data-en="Videos that fill your courses every enrolment season.">فيديوهات تملأ مقاعد الدورات في كل موسم تسجيل.</p><span class="go" data-ar="شاهد العرض ←" data-en="View the presentation →">شاهد العرض ←</span></a></div>
 </div></section>
 
 <section class="block" id="process"><div class="shell">
@@ -350,7 +456,7 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
  <div class="head"><div><p class="eyebrow" data-ar="من نحن" data-en="WHO WE ARE">من نحن</p><h2 data-ar="رؤيتنا ورسالتنا." data-en="Our vision and mission.">رؤيتنا ورسالتنا.</h2></div></div>
  <div class="vm">
   <article><h3 data-ar="الرؤية" data-en="VISION">الرؤية</h3><p data-ar="أن تكون أوراكشن العنوان العربي الأول للإعلان السينمائي المصنوع بالذكاء الاصطناعي، حيث تتحول كل فكرة غير مألوفة إلى قصة يتذكرها الناس." data-en="To be the leading Arabic name in AI-made cinematic advertising, where every unexpected idea becomes a story people remember.">أن تكون أوراكشن العنوان العربي الأول للإعلان السينمائي المصنوع بالذكاء الاصطناعي، حيث تتحول كل فكرة غير مألوفة إلى قصة يتذكرها الناس.</p></article>
-  <article><h3 data-ar="الرسالة" data-en="MISSION">الرسالة</h3><p data-ar="نساعد العلامات التجارية وصنّاع المحتوى على أن يُرَوا ويُسمَعوا، بمحتوى يجمع الحكاية العربية والصوت البشري وأحدث أدوات الذكاء الاصطناعي، بجودة سينمائية وسرعة تناسب عصر المنصات." data-en="We help brands and creators be seen and heard, with content that combines Arabic storytelling, human voice and the latest AI tools, at cinematic quality and platform speed.">نساعد العلامات التجارية وصنّاع المحتوى على أن يُرَوا ويُسمَعوا، بمحتوى يجمع الحكاية العربية والصوت البشري وأحدث أدوات الذكاء الاصطناعي، بجودة سينمائية وسرعة تناسب عصر المنصات.</p></article>
+  <article><h3 data-ar="الرسالة" data-en="MISSION">الرسالة</h3><p data-ar="نساعد العلامات التجارية ودور النشر والكتّاب وصنّاع المحتوى على أن يُرَوا ويُسمَعوا، بمحتوى يجمع الحكاية العربية والصوت البشري وأحدث أدوات الذكاء الاصطناعي، بجودة سينمائية وسرعة تناسب عصر المنصات." data-en="We help brands, publishers, authors and creators be seen and heard, with content that combines Arabic storytelling, human voice and the latest AI tools, at cinematic quality and platform speed.">نساعد العلامات التجارية ودور النشر والكتّاب وصنّاع المحتوى على أن يُرَوا ويُسمَعوا، بمحتوى يجمع الحكاية العربية والصوت البشري وأحدث أدوات الذكاء الاصطناعي، بجودة سينمائية وسرعة تناسب عصر المنصات.</p></article>
  </div>
  <div class="values">
   <span data-ar="✦ الفكرة أولًا" data-en="✦ Idea first">✦ الفكرة أولًا</span>
@@ -385,9 +491,12 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
 <script>
 (function(){
 const WA='96569975288';
-const YC={"sally":1000,"spinosaurus":1000,"gamestore": 941, "cinderella": 942, "violet": 929, "noor": 944, "hakawati": 935, "ayat-magic": 930, "qamar": 940, "alice": 925, "narrator": 927, "last-signal": 936, "moses": 921, "three-kingdoms": 911};
+const YC={"locke":1000,"notre-dame":1000,"lourde":1000,"sally":1000,"spinosaurus":1000,"gamestore": 941, "cinderella": 942, "violet": 929, "noor": 944, "hakawati": 935, "ayat-magic": 930, "qamar": 940, "alice": 925, "narrator": 1000, "last-signal": 936, "moses": 921, "three-kingdoms": 911};
 const A='https://salman-creative-work.github.io/assets/';
 const works=[
+ {id:'locke',t:'story',ar:'أكاذيب لوك لامورا',en:'The Lies of Locke Lamora',kar:'أغنية «ضحكتي تخفي دهائي»',ken:'“My Smile Hides My Cunning” — song',vl:'assets/locke-song.mp4',img:'locke.webp'},
+ {id:'notre-dame',t:'trailer',ar:'أحدب نوتردام',en:'The Hunchback of Notre-Dame',kar:'تريلر سينمائي عن رواية فيكتور هوغو',ken:'Cinematic trailer from Victor Hugo’s novel',vl:'assets/notre-dame-trailer.mp4',img:'notre-dame.webp'},
+ {id:'lourde',t:'story',ar:'لورد: الفدية الأخيرة',en:'LOURDE — The Last Ransom',kar:'فيلم أكشن قصير بدبلجة لبنانية',ken:'Short action film, Lebanese Arabic dub',vl:'assets/lourde-trailer.mp4',img:'lourde.webp'},
  {id:'sally',t:'trailer',ar:'سالي',en:'Sally',kar:'تريلر سينمائي بوجوه حقيقية',ken:'Cinematic trailer with a real cast',ig:'DfvErITtCep',img:'sally.avif'},
  {id:'spinosaurus',t:'story',ar:'السبينوصور — سيد الأنهار القديمة',en:'Spinosaurus — Lord of the Ancient Rivers',kar:'فيلم سينمائي كامل',ken:'Full cinematic film',ig:'DfsLk0hN9UG',img:'spinosaurus.avif'},
  {id:'gamestore',t:'ad',ar:'GAMESTORE — بعد الإغلاق',en:'GAMESTORE — After Closing',kar:'فيلم إعلاني لمتجر ألعاب',ken:'Gaming retail brand film',v:'gamestore'},
@@ -397,7 +506,7 @@ const works=[
  {id:'hakawati',t:'ad',ar:'الحكواتي الصغير',en:'The Little Storyteller',kar:'إعلان قصصي للأطفال والعائلة',ken:'Children & family story ad',v:'hakawati'},
  {id:'qamar',t:'ad',ar:'قمر الزمان',en:'Qamar Al Zaman',kar:'نموذج إعلان لعيادة أسنان',ken:'Dental clinic ad concept',v:'qamar'},
  {id:'noor',t:'story',ar:'فوازير فوزية',en:"Fawzia's Riddles",kar:'حكاية رمضانية بشخصيات متحركة',ken:'Animated Ramadan story',v:'noor'},
- {id:'narrator',t:'story',ar:'حين كذب الراوي',en:'When the Narrator Lied',kar:'فيلم فانتازيا قصير',ken:'Fantasy short film',v:'narrator'},
+ {id:'narrator',t:'story',ar:'حين كذب الراوي',en:'When the Narrator Lied',kar:'بطولة نوف · فانتازيا عن كتاب يكتب الحكاية',ken:'Starring Nouf · a fantasy about a book that writes the story',v:'narrator',img:'nouf-narrator.webp'},
  {id:'three-kingdoms',t:'story',ar:'رومانسية الممالك الثلاث',en:'Romance of the Three Kingdoms',kar:'معالجة ملحمية',ken:'Epic storytelling',ig:'Dc89LfAtJ-H'},
  {id:'alice',t:'trailer',ar:'كوابيس أليس',en:"Alice's Nightmares",kar:'تريلر فانتازيا ورعب',ken:'Fantasy horror trailer',v:'alice'},
  {id:'last-signal',t:'trailer',ar:'الإشارة الأخيرة',en:'The Last Signal',kar:'تريلر رعب سينمائي',ken:'Cinematic horror trailer',v:'last-signal'}
@@ -430,7 +539,7 @@ const voices=[
  {ar:'منى حسن',en:'Mona Hassan',i:'م',rar:'صوت البطلة الذي يحمل المشاعر',ren:'A lead voice that carries emotion',works:[{t:['سالي','Sally'],r:['دور البطولة في «سالي»','The lead in “Sally”'],img:'assets/sally.avif',y:1000,u:'https://www.instagram.com/reel/DfvErITtCep/'}]},
  {ar:'بشرى الحلواني',en:'Bushra Al-Halwani',i:'ب',rar:'حضور قوي يملأ المشهد',ren:'A commanding presence that fills the scene',works:[{t:['الآنسة منشن','Miss Minchin'],r:['«سالي»','“Sally”'],img:'assets/sally.avif',y:1000,u:'https://www.instagram.com/reel/DfvErITtCep/'}]},
  {ar:'لجين الجابري',en:'Lujain Al-Jaber',i:'ل',rar:'صوت الغناء والإحساس',ren:'Vocals with feeling',works:[{t:['زهرة الحنان','Zahrat Al Hanan'],r:['أغنية تريلر «سالي»','The song of the “Sally” trailer'],img:'assets/sally.avif',y:1000,u:'https://www.instagram.com/reel/DfvErITtCep/'}]},
- {ar:'نور علي',en:'Noor Ali',i:'ن',rar:'أداء إعلاني وشخصيات',ren:'Ad reads and character performance',works:[{t:['لارا','Lara'],r:['«الأرقام المتكررة»','“Recurring Numbers”'],img:A+'covers-20261110/recurring-numbers.webp',y:915,u:'https://www.youtube.com/watch?v=O_yIDS8B7Mo'},{t:['Dance','Dance'],r:['إعلان عطر','Perfume ad'],img:A+'covers-20261110/noor-ateej-dance.webp',y:1000,u:'https://www.instagram.com/reel/DP4QltxCCNO/'},{t:['هُيام','Huyam'],r:['إعلان عطر','Perfume ad'],img:A+'covers-20261110/noor-ateej-huyam.webp',y:1000,u:'https://www.instagram.com/reel/DO9KTB1iN1w/'}]},
+ {ar:'نور علي',en:'Noor Ali',i:'ن',rar:'أداء إعلاني وشخصيات',ren:'Ad reads and character performance',works:[{t:['ضحكتي تخفي دهائي','My Smile Hides My Cunning'],r:['أغنية «أكاذيب لوك لامورا»','Song of “The Lies of Locke Lamora”'],img:'assets/locke.webp',y:1000,u:'https://www.instagram.com/reel/DgS30UuNgVr/'},{t:['لارا','Lara'],r:['«الأرقام المتكررة»','“Recurring Numbers”'],img:A+'covers-20261110/recurring-numbers.webp',y:915,u:'https://www.youtube.com/watch?v=O_yIDS8B7Mo'},{t:['Dance','Dance'],r:['إعلان عطر','Perfume ad'],img:A+'covers-20261110/noor-ateej-dance.webp',y:1000,u:'https://www.instagram.com/reel/DP4QltxCCNO/'},{t:['هُيام','Huyam'],r:['إعلان عطر','Perfume ad'],img:A+'covers-20261110/noor-ateej-huyam.webp',y:1000,u:'https://www.instagram.com/reel/DO9KTB1iN1w/'}]},
  {ar:'سلمان غازي',en:'Salman Ghazi',i:'س',rar:'الشخصيات المركّبة والأداء الدرامي',ren:'Complex characters and dramatic delivery',works:[{t:['الجوكر','The Joker'],r:['أمام باتمان','Opposite Batman'],img:A+'covers-20261110/joker.webp',y:800,u:'https://www.instagram.com/reel/DSNeTZoCNuu/'},{t:['ويليام والاس','William Wallace'],r:['«القلب الشجاع» بالفصحى','“Braveheart” in Arabic'],img:A+'covers-20261110/wallace.webp',y:880,u:'https://www.instagram.com/reel/DHbjUHqtJK9/'},{t:['العجوز الحكيم','The old sage'],r:['«كايلا»','“Kayla”'],img:A+'covers-20261110/kayla.webp',y:915,u:'https://www.instagram.com/reel/DcL95ZPtzSc/'},{t:['رأس السنة','New Year'],r:['مقطع المناسبة','The celebration piece'],img:A+'covers-20261110/new-year.webp',y:885,u:'https://www.instagram.com/reel/DS8bJZRiI2C/'},{t:['شرشبيل وهلهول','Gargamel & Azrael'],r:['«السنافر» · شخصيتان بصوت واحد','“The Smurfs” · two characters, one voice'],img:A+'covers-20261110/smurfs.webp',y:915,u:'https://www.instagram.com/reel/DYpfOk2N4J5/'}]}
 ];
 function calc(){const m=+document.getElementById('calc-min').value,e=calcList()[calcLv],d=disc(m),per=Math.round(e.pm*(1-d)),tot=per*m,save=e.pm*m-tot,f=n=>n.toLocaleString('en-US');
@@ -445,14 +554,59 @@ const xs=[
  {ar:'اشرحها ببساطة',en:'Explain It Simply',kind:['فيديو تعريفي وتوعوي','Explainer and awareness video'],tar:'فكرتك أو خدمتك… مفهومة في دقيقة',ten:'Your idea or service, understood in a minute',usd:'199',unit:['للدقيقة','per minute'],items:[['نص يبسّط الفكرة','A script that simplifies the idea'],['رسوم وحركة بالذكاء الاصطناعي','AI visuals and motion'],['تعليق صوتي وموسيقى','Voice-over and music'],['مقاسان للنشر','Two formats for posting'],['خصم الطول: حتى 20%','Length discount: up to 20%']],gift:['نسخة قصيرة 15 ثانية للإعلانات','A 15-second cut for ads']},
  {ar:'واجهة المتجر',en:'Storefront',kind:['محتوى المتاجر','E-store content'],tar:'منتجاتك تبيع نفسها بالصورة والحركة',ten:'Products that sell themselves through image and motion',usd:'99',unit:['للمنتج','per product'],items:[['فيديو منتج قصير (15 ثانية)','A short product video (15 s)'],['3 صور إعلانية للمنتج','3 ad images per product'],['مقاسات المتجر والسوشال','Store and social formats'],['من 5 منتجات خصم 10%، ومن 10 خصم 15%','10% off from 5 products, 15% from 10']],gift:['صورة غلاف للمتجر بهوية موحّدة','A matching storefront banner']}
 ];
-const services=[['إدارة حسابات كاملة','Full account management'],['فيلم وثائقي','Documentary film'],['فيديو تعريفي أو توعوي','Explainer or awareness video'],['محتوى للمتجر الإلكتروني','E-store content'],['إعلان «ومضة» القصير','Flash short ad'],['إعلان «العرض الأول» السينمائي','Premiere cinematic ad'],['حلقة أو حكاية متحركة (بالدقيقة)','Animated episode or story (per minute)'],['باقة شهرية: الشرارة أو الصعود أو الملحمة','Monthly plan: Spark, Rise or Saga'],['تعليق صوتي ودوبلاج','Voice-over & dubbing'],['محتوى لعيادة أو معهد','Content for a clinic or institute'],['شيء آخر','Something else']];
+const services=[['تريلر لكتاب أو رواية','Book or novel trailer'],['كتاب صوتي بأداء تمثيلي','Dramatized audiobook'],['باقة إطلاق إصدار لدار نشر','Title launch package for a publisher'],['شراكة دائمة لدور النشر (الفصل / الرواية / المكتبة)','Publishing partnership (Chapter / Novel / Library)'],['إدارة حسابات كاملة','Full account management'],['فيلم وثائقي','Documentary film'],['فيديو تعريفي أو توعوي','Explainer or awareness video'],['محتوى للمتجر الإلكتروني','E-store content'],['إعلان «ومضة» القصير','Flash short ad'],['إعلان «العرض الأول» السينمائي','Premiere cinematic ad'],['حلقة أو حكاية متحركة (بالدقيقة)','Animated episode or story (per minute)'],['باقة شهرية: الشرارة أو الصعود أو الملحمة','Monthly plan: Spark, Rise or Saga'],['تعليق صوتي ودوبلاج','Voice-over & dubbing'],['محتوى لعيادة أو معهد','Content for a clinic or institute'],['شيء آخر','Something else']];
 const isEn=()=>document.documentElement.lang==='en';
 const T=(a,e)=>isEn()?e:a;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const books={
+ shelf:['locke','notre-dame','narrator','sally'],
+ src:{'notre-dame':['عن رواية فيكتور هوغو','From Victor Hugo’s novel'],locke:['عن رواية سكوت لينش','From Scott Lynch’s novel'],sally:['عن رواية «الأميرة الصغيرة»','From “A Little Princess”'],alice:['عن «أليس في بلاد العجائب»','From “Alice in Wonderland”'],'three-kingdoms':['عن الرواية الملحمية الصينية','From the Chinese epic novel'],narrator:['بطولة نوف · مرآة تتأخر وكتاب يسبقها','Starring Nouf · a late mirror and a book ahead of it']},
+ why:[
+  ['👁','القرّاء يكتشفون الكتب بالفيديو','Readers discover books through video','مجتمعات القراءة على تيك توك وإنستغرام صارت تصنع قوائم الأكثر مبيعًا، والكتاب الذي يُرى يُشترى.','Reading communities on TikTok and Instagram now shape bestseller lists. A book that is seen is a book that is bought.'],
+  ['🎙','صوت عربي حقيقي','A real Arabic voice','فريق دبلجة وأداء تمثيلي بالفصحى وباللهجات، لا أصوات آلية باردة.','A dubbing and acting team in Modern Standard Arabic and dialects, not cold synthetic voices.'],
+  ['🎞','جودة سينمائية بميزانية نشر','Cinematic quality on a publishing budget','الذكاء الاصطناعي يمنحكم عالمًا بصريًا يشبه الأفلام الكبرى بجزء بسيط من تكلفة التصوير.','AI gives you a world that looks like a big film, for a fraction of the cost of a shoot.'],
+  ['✍️','صنّاع حكايات قبل أن نكون صنّاع فيديو','Storytellers before video makers','فريقنا يكتب الفانتازيا وينشرها، فنفهم ما يريد الكاتب أن يصل إلى قارئه.','Our team writes and publishes fantasy, so we understand what an author wants readers to feel.']
+ ],
+ partner:{
+  perks:[
+   ['🏷','خصم 20% دائم','20% off, always','على أي خدمة كتب خارج الباقة','On any book service outside the plan'],
+   ['⚡','أولوية التسليم','Priority delivery','إصداراتكم تتقدّم جدول الإنتاج','Your titles move to the front of production'],
+   ['🤝','مدير حساب ثابت','A dedicated manager','شخص واحد يعرف قائمتكم وهويتكم','One person who knows your list and identity'],
+   ['🎪','جاهزون للمعرض','Fair-ready','فيديو جناح الدار مجانًا مرة في السنة','A free booth-screen loop once a year']
+  ],
+  plans:[
+   {ar:'الفصل',en:'Chapter',usd:'699',val:['قيمة خدماتها منفردة: أكثر من <span dir="ltr">$747</span>','Worth over $747 at single rates'],tar:'لدار تطلق إصدارًا أو اثنين كل شهر',ten:'For a publisher launching one or two titles a month',items:[['3 تريلرات «لمحة» شهريًا','3 “Glimpse” teasers a month'],['6 ريلز اقتباسات من إصداراتكم','6 quote Reels from your titles'],['خطة نشر شهرية للإصدارات','A monthly release posting plan'],['جولة تعديل لكل عمل','One revision per piece']]},
+   {ar:'الرواية',en:'Novel',usd:'1,499',feat:['الأنسب لمعظم دور النشر','Right for most publishers'],val:['قيمة التريلرات وحدها: <span dir="ltr">$1,797</span>','Trailers alone are worth $1,797'],tar:'لدار تريد أن يرى قرّاؤها كل إصدار كفيلم',ten:'For a publisher that wants every title seen like a film',items:[['تريلر سينمائي «العرض الأول للرواية» شهريًا','A cinematic “Novel Premiere” trailer every month'],['تريلران «لمحة» إضافيان','Two extra “Glimpse” teasers'],['10 ريلز اقتباسات ومشاهد','10 quote and scene Reels'],['بطاقات تعريف بشخصيات الإصدار','Character cards for the title'],['جولتا تعديل لكل عمل','Two revisions per piece']]},
+   {ar:'المكتبة',en:'Library',usd:'2,799',val:['قيمة التريلرات وحدها: <span dir="ltr">$3,594</span>','Trailers alone are worth $3,594'],tar:'لدار كبيرة بقائمة إصدارات وحساب يحتاج حضورًا يوميًا',ten:'For a large publisher with a full list and a daily social presence',items:[['تريلران سينمائيان شهريًا','Two cinematic trailers a month'],['4 تريلرات «لمحة»','4 “Glimpse” teasers'],['16 ريلز اقتباسات ومشاهد','16 quote and scene Reels'],['إدارة حساب الدار على منصة واحدة','Management of the publisher’s account on one platform'],['أغنية رواية أو فصل صوتي تمثيلي كل 3 أشهر','A novel song or a performed audio chapter every 3 months']]}
+  ],
+  terms:[['📅 أقل التزام: 3 أشهر','📅 Minimum term: 3 months'],['🎁 6 أشهر: شهر «لمحة» مجاني','🎁 6 months: one free month of “Glimpse” teasers'],['💎 12 شهرًا: خصم 10% إضافي على الباقة','💎 12 months: an extra 10% off the plan'],['🧪 جرّبونا أولًا: عيّنة «لمحة» بنصف السعر لأول إصدار','🧪 Try us first: a half-price “Glimpse” for your first title']]
+ },
+ svc:[
+  {ar:'لمحة',en:'Glimpse',kind:['تريلر قصير للكتاب','Short book teaser'],tar:'غلاف يتحرك وعبارة تشدّ القارئ',ten:'A moving cover and a line that hooks the reader',usd:'249',items:[['15 إلى 30 ثانية من عالم الكتاب','15–30 seconds from the book’s world'],['غلاف متحرك واقتباس مختار من النص','Animated cover and a chosen quote'],['موسيقى مرخّصة','Licensed music'],['مقاس عمودي للريلز وتيك توك','Vertical format for Reels and TikTok']]},
+  {ar:'العرض الأول للرواية',en:'Novel Premiere',kind:['تريلر سينمائي','Cinematic book trailer'],tar:'روايتكم كأنها فيلم سيُعرض قريبًا',ten:'Your novel, like a film coming soon',usd:'1,299',feat:['الأكثر طلبًا لدور النشر','Publishers’ favourite'],items:[['30 إلى 60 ثانية بمشاهد من أحداث الرواية','30–60 seconds of scenes from the novel'],['شخصيات مطابقة لأوصاف النص','Characters matched to the text’s descriptions'],['راوٍ بصوت بشري وتصميم صوت','Human narrator and sound design'],['نسخة أفقية ليوتيوب وعمودية للريلز','Horizontal for YouTube, vertical for Reels']]},
+  {ar:'الكتاب المسموع',en:'Dramatized Audiobook',kind:['كتاب صوتي بأداء تمثيلي','Performed audiobook'],tar:'كل شخصية بصوتها، كأنها مسلسل إذاعي',ten:'Every character with its own voice, like a radio drama',ask:['السعر حسب عدد الساعات والأصوات','Priced by length and number of voices'],items:[['راوٍ رئيسي وأصوات للشخصيات','A lead narrator and character voices'],['الفصحى أو اللهجة التي تختارونها','MSA or the dialect you choose'],['مؤثرات وموسيقى خفيفة','Light effects and music'],['ملفات جاهزة لمنصات الكتب الصوتية','Files ready for audiobook platforms']]},
+  {ar:'أغنية الرواية',en:'The Novel’s Song',kind:['أغنية وكليب','Song & music video'],feat:['مثل «ضحكتي تخفي دهائي»','Like “My Smile Hides My Cunning”'],tar:'لحن يحمل روح الحكاية ويعلق في ذاكرة القارئ',ten:'A melody that carries the story’s soul',ask:['السعر حسب طول الأغنية والكليب','Priced by song and video length'],items:[['كلمات مستوحاة من أحداث الرواية','Lyrics drawn from the novel’s events'],['غناء بصوت بشري حقيقي','Sung by a real human voice'],['كليب من مشاهد عالم الكتاب','A music video from the book’s world'],['تترات باسم الدار والمؤلف','Credits for the publisher and author']]},
+  {ar:'إطلاق إصدار',en:'Title Launch',kind:['باقة إطلاق كاملة','Full launch package'],tar:'كل ما تحتاجه الدار لموسم المعرض في باقة واحدة',ten:'Everything a publisher needs for fair season, in one package',ask:['نرسل لكم عرضًا حسب عدد الإصدارات','Quoted by number of titles'],items:[['تريلر سينمائي للإصدار','A cinematic trailer for the title'],['8 ريلز اقتباسات ومشاهد قصيرة','8 quote and scene Reels'],['بطاقات تعريف بالشخصيات وستوري العدّ التنازلي','Character cards and countdown stories'],['فيديو لشاشات جناح الدار في المعرض','A loop for your fair booth screens']]},
+  {ar:'عالم الكتاب',en:'Book World',kind:['تصميم بصري للشخصيات والعالم','Character & world visuals'],tar:'صور الشخصيات والأماكن للغلاف والحملات',ten:'Characters and places for covers and campaigns',ask:['السعر حسب عدد الشخصيات','Priced by number of characters'],items:[['صور شخصيات ثابتة الملامح','Consistent character portraits'],['لوحات للأماكن والمدن','Location and city artwork'],['مقترحات غلاف','Cover concepts'],['تُستخدم لاحقًا في التريلر والحلقات','Reusable later in trailers and episodes']]}
+ ]
+};
+function renderBooks(){
+ const msg=T('مرحبًا أوراكشن، نحن ','Hi ORAKTION, we are ')+T('(دار نشر / كاتب) ونريد التحدث عن عمل لكتابنا: ','(a publisher / an author) and would like to talk about work for our book: ');
+ ['bk-wa','bk-wa2'].forEach(id=>document.getElementById(id).href=waLink(msg));
+ document.getElementById('bk-wa3').href=waLink(T('مرحبًا أوراكشن، سمعنا «ضحكتي تخفي دهائي» ونريد أغنية وكليبًا لروايتنا: ','Hi ORAKTION, we heard “My Smile Hides My Cunning” and would like a song and video for our novel: '));
+ document.getElementById('bk-shelf').innerHTML=books.shelf.map(id=>{const w=works.find(x=>x.id===id);if(!w)return'';return `<button class="work" type="button" ${w.vl?`data-video="${w.vl}"`:w.v?`data-video="${A}oraktion-${w.v}.mp4"`:`data-ig="${w.ig}"`}><span class="pic" style="--s:${(1000/(YC[w.id]||940)).toFixed(4)}"><img src="${w.img?'assets/'+w.img:A+'covers-20261110/'+w.id+'.webp'}" alt="${esc(T(w.ar,w.en))}" loading="lazy" width="800" height="1000"></span><span class="cap"><small>${esc(T(...books.src[id]))}</small><strong>${esc(T(w.ar,w.en))}</strong></span></button>`;}).join('');
+ document.getElementById('bk-why').innerHTML=books.why.map(w=>`<article><b>${w[0]}</b><h3>${T(w[1],w[2])}</h3><p>${T(w[3],w[4])}</p></article>`).join('');
+ document.getElementById('bk-svc').innerHTML=books.svc.map(p=>`<article class="pk${p.feat?' feat':''}">${p.feat?`<span class="flag">${T(...p.feat)}</span>`:''}<small class="kind">${T(...p.kind)}</small><h3>${T('«'+p.ar+'»',p.en)}</h3><p class="tag">${T(p.tar,p.ten)}</p>${p.usd?`<p class="price"><small>${T('يبدأ من','From')}</small><b dir="ltr">$${p.usd}</b></p>`:`<p class="ask">${T(...p.ask)}</p>`}<ul>${p.items.map(i=>`<li>${T(...i)}</li>`).join('')}</ul><a class="wa-btn" target="_blank" rel="noopener" href="${waLink(T('مرحبًا أوراكشن، نريد خدمة «'+p.ar+'» لكتاب: ','Hi ORAKTION, we would like '+p.en+' for the book: '))}">${T('اطلب «'+p.ar+'» ↗','Request '+p.en+' ↗')}</a></article>`).join('');
+ const P=books.partner;
+ document.getElementById('bk-perks').innerHTML=P.perks.map(x=>`<div><b>${x[0]} ${T(x[1],x[2])}</b>${T(x[3],x[4])}</div>`).join('');
+ document.getElementById('bk-plans').innerHTML=P.plans.map(p=>`<article class="pk${p.feat?' feat':''}">${p.feat?`<span class="flag">${T(...p.feat)}</span>`:''}<small class="kind">${T('شراكة شهرية','Monthly partnership')}</small><h3>${T('«'+p.ar+'»',p.en)}</h3><p class="tag">${T(p.tar,p.ten)}</p><p class="price"><b dir="ltr">$${p.usd}</b><span>${T('شهريًا','per month')}</span></p><p class="val">${T(...p.val)}</p><ul>${p.items.map(i=>`<li>${T(...i)}</li>`).join('')}</ul><a class="wa-btn" target="_blank" rel="noopener" href="${waLink(T('مرحبًا أوراكشن، نحن دار نشر ونرغب في شراكة «'+p.ar+'». اسم الدار وعدد إصداراتنا السنوية: ','Hi ORAKTION, we are a publisher interested in the '+p.en+' partnership. Our name and yearly titles: '))}">${T('ابدأ شراكة «'+p.ar+'» ↗','Start the '+p.en+' partnership ↗')}</a></article>`).join('');
+ document.getElementById('bk-terms').innerHTML=P.terms.map(t=>`<span>${T(...t)}</span>`).join('');
+}
 function render(){
+ renderBooks();
  const W=document.getElementById('works');const f=(document.querySelector('.filters [aria-pressed=true]')||{}).dataset?.f||'all';
- W.innerHTML=works.map(w=>`<button class="work" type="button" data-t="${w.t}" ${w.v?`data-video="${A}oraktion-${w.v}.mp4"`:`data-ig="${w.ig}"`} ${f!=='all'&&f!==w.t?'hidden':''}><span class="pic" style="--s:${(1000/(YC[w.id]||940)).toFixed(4)}"><img src="${w.img?'assets/'+w.img:A+'covers-20261110/'+w.id+'.webp'}" alt="${esc(T(w.ar,w.en))}" loading="lazy" width="800" height="1000"></span><span class="cap"><small>${esc(T(w.kar,w.ken))}</small><strong>${esc(T(w.ar,w.en))}</strong></span></button>`).join('');
+ W.innerHTML=works.map(w=>`<button class="work" type="button" data-t="${w.t}" ${w.vl?`data-video="${w.vl}"`:w.v?`data-video="${A}oraktion-${w.v}.mp4"`:`data-ig="${w.ig}"`} ${f!=='all'&&f!==w.t?'hidden':''}><span class="pic" style="--s:${(1000/(YC[w.id]||940)).toFixed(4)}"><img src="${w.img?'assets/'+w.img:A+'covers-20261110/'+w.id+'.webp'}" alt="${esc(T(w.ar,w.en))}" loading="lazy" width="800" height="1000"></span><span class="cap"><small>${esc(T(w.kar,w.ken))}</small><strong>${esc(T(w.ar,w.en))}</strong></span></button>`).join('');
  document.getElementById('plans').innerHTML=plans.map(p=>`<article class="pk${p.feat?' feat':''}">${p.feat?`<span class="flag">${T(...p.feat)}</span>`:''}<h3>${T(p.ar,p.en)}</h3><p class="tag">${T(p.tar,p.ten)}</p><p class="price"><small>${T('يبدأ من','From')}</small><b dir="ltr">$${p.usd}</b><span>${T('شهريًا','per month')}</span></p><ul>${p.items.map(i=>`<li>${T(...i)}</li>`).join('')}</ul><p class="gift"><b>${T('🎁 هدية الباقة:','🎁 Included gift:')}</b> ${T(...p.gift)}</p><a class="wa-btn" target="_blank" rel="noopener" href="${waLink(T('مرحبًا أوراكشن، أريد باقة «'+p.ar+'». حسابي أو نشاطي: ','Hi ORAKTION, I am interested in the '+p.en+' plan. My account or business: '))}">${T(...p.cta)}</a></article>`).join('');
  document.getElementById('episodes').innerHTML=eps.map(p=>`<article class="pk${p.feat?' feat':''}">${p.feat?`<span class="flag">${T(...p.feat)}</span>`:''}<h3><span class="q" dir="ltr">${p.q}</span> ${T(p.ar,p.en)}</h3><p class="tag">${T(p.tar,p.ten)}</p><p class="price"><b dir="ltr">$${p.pm}</b><span>${T('للدقيقة','per minute')}</span></p><ul>${p.items.map(i=>`<li>${T(...i)}</li>`).join('')}</ul><a class="wa-btn" target="_blank" rel="noopener" href="${waLink(T('مرحبًا أوراكشن، أريد حكاية متحركة بمستوى «'+p.ar+'» '+p.q+'. المدة التقريبية وفكرتي: ','Hi ORAKTION, I would like an animated story at the '+p.en+' ('+p.q+') level. Approximate length and idea: '))}">${T('اختر «'+p.ar+'» ↗','Choose '+p.en+' ↗')}</a></article>`).join('');
  document.getElementById('voicelist').innerHTML=voices.map(v=>`<article class="voice${v.works.length<2?' s':''}"><div class="who"><span class="av">${v.i}</span><h3>${T(v.ar,v.en)}</h3><p class="role">${T(v.rar,v.ren)}</p><a class="ask" target="_blank" rel="noopener" href="${waLink(T('مرحبًا أوراكشن، أود الاستفسار عن صوت '+v.ar+' لمشروعي: ','Hi ORAKTION, I would like to ask about '+v.en+'\'s voice for my project: '))}">${T('اطلب هذا الصوت ↗','Ask for this voice ↗')}</a></div><div class="vworks">${v.works.map(w=>`<a class="vw" target="_blank" rel="noopener" href="${w.u}"><span class="pic" style="--s:${(1000/w.y).toFixed(4)}"><img src="${w.img}" alt="${esc(T(w.t[0],w.t[1]))}" loading="lazy" width="800" height="1000"></span><b>${T(...w.t)}</b><small>${T(...w.r)}</small></a>`).join('')}</div></article>`).join('');
@@ -468,7 +622,7 @@ function render(){
  document.getElementById('mb-w').textContent=T('واتساب','WhatsApp');document.getElementById('mb-c').textContent=T('دعنا نصنع محتواك ✦','Let us create your content ✦');
  const g=T('مرحبًا أوراكشن، وصلت إليكم من موقعكم وأود التحدث عن: ','Hi ORAKTION, I found you through your website and would like to talk about: ');
  document.getElementById('mb-w').href=waLink(g);document.getElementById('wa-direct').href=waLink(g);
- document.title=T('ORAKTION | أوراكشن — إعلانات وحكايات ووثائقيات بالذكاء الاصطناعي','ORAKTION — AI ads, stories and documentaries');
+ document.title=T('ORAKTION | أوراكشن — إعلانات وتريلرات كتب وحكايات بالذكاء الاصطناعي','ORAKTION — AI ads, book trailers and stories');
 }
 function setLang(l,save){document.documentElement.lang=l;document.documentElement.dir=l==='en'?'ltr':'rtl';if(save){try{localStorage.setItem('ork-lang-v2',l)}catch(e){}}render();}
 document.getElementById('lang').addEventListener('click',()=>setLang(isEn()?'ar':'en',true));
